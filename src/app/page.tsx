@@ -59,6 +59,30 @@ export default function Home() {
               </div>
             </div>
           </div>
+          
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+            <div className="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+              <div>
+                <h2 className="text-2xl font-bold text-gray-900">
+                  Rekomendasi Jurnal App
+                </h2>
+                <p className="mt-3 max-w-3xl text-lg text-gray-500">
+                  Laravel, PostgreSQL, Sastrawi, Pre-processing Text
+                </p>
+              </div>
+              <div className="mt-8 lg:mt-0 flex justify-center lg:justify-end">
+                <a
+                  href="https://smbsm-main-hf65vz.free.laravel.cloud/skripsi"
+                  target="_blank"
+                  className="cursor-pointer"
+                >
+                  <button className="text-lg rounded-full cursor-pointer">
+                    View website {">"}
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
 
         </section>
       </main>
